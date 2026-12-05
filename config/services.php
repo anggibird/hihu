@@ -34,5 +34,8 @@ return [
             'channel' => env('SLACK_BOT_USER_DEFAULT_CHANNEL'),
         ],
     ],
-
+    'qris' => [
+        'url' => env('QRIS_API_URL'),
+        'token' => env('QRIS_API_TOKEN'),
+    ],
 ];
